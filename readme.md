@@ -1,0 +1,28 @@
+# Selenium Basic 2601
+- Group: https://t.me/+O53N2KTVxF84ODQ1
+# Videos
+
+- [01-introduction](youtube.com)
+- [02 Selenium Basic](https://youtu.be/FQL4C6OVgOM)
+- [03 Java Basic](https://youtu.be/cC0yFvFWJs4)
+- [04 Java Basic 02](https://youtu.be/WhF0TRnQiUo)
+- [05 Java Basic 03](https://youtu.be/wi6T5C8vAOA)
+- [06 Java Basic 04](https://youtu.be/2SwUtfoeSZA)
+- [07 Java basic 05](https://youtu.be/77o7s7JF5jg)
+- [08 Java basic 06](https://youtu.be/X4stihAWZz0)
+- [09 Selenium Service & Options](https://youtu.be/XG55ByzBs3U)
+- [10 Locator](https://youtu.be/9tOQS2VG1lE)
+- [11 Locator 02](https://youtu.be/rbZ_n_Fq6dY)
+- [12 Locator 03](https://youtu.be/6ZunQhj1jf0)
+- [13 Locator 04](https://youtu.be/-VrQqmdCe9c)
+- [14 Element interactions](https://youtu.be/QJsvMp99OcE)
+- [15 Wait](https://youtu.be/RfTaIOwOcog)
+- [16 Wait and Actions](https://youtu.be/sBZXWcgqi7A)
+- [17 Actions](https://youtu.be/M9fr-8AJXgs)
+- [18 Actions 02](https://youtu.be/Aibwzvz6vrk)
+- [19 TestNG](https://youtu.be/2FUrZ1ZjqR8)
+- [20 TestNG 02](https://youtu.be/2sP3FkMq4Ns)
+- [21 Framework](https://youtu.be/pVT5TSHzOGk)
+- [22 Framework 02](https://youtu.be/J6-yFKEXzoE)
+- [23 Framework 03](https://youtu.be/bHwff4aGtbM)
+- [24 Framework 04](https://youtu.be/ovNNsDFtMss)
